@@ -1,0 +1,10 @@
+{
+  "C_Cpp.default.intelliSenseMode": "windows-msvc-x64",
+  "C_Cpp.default.cppStandard": "c++17",
+  "cmake.configureOnOpen": true,
+  "cmake.generator": "Ninja",
+  "cmake.buildDirectory": "${workspaceFolder}/build"
+  "files.associations": {
+    "*.h": "cpp"
+  }
+}

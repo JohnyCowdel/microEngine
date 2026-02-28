@@ -1,0 +1,28 @@
+{
+  "configurations": [
+    {
+      "name": "Windows-MSVC",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "${workspaceFolder}/external/SDL/include",
+        "${workspaceFolder}/external/SDL/include/SDL3"
+      ],
+      "defines": [],
+      "compilerPath": "cl.exe",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json",
+      "configurationProvider": "ms-vscode.cmake-tools",
+      "browse": {
+        "path": [
+          "${workspaceFolder}/**",
+          "${workspaceFolder}/external/SDL/include",
+          "${workspaceFolder}/external/SDL/include/SDL3"
+        ],
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "windows-msvc-x64"
+    }
+  ],
+  "version": 4
+}
